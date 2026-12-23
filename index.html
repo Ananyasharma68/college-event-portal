@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rangmanch 2027 | College Festival Portal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#home">Rangmanch 2027</a>
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#events">Events</a><a href="#schedule">Schedule</a>
+      <a href="#register">Register</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page" id="home">
+      <div class="hero">
+        <h1>Two days. One campus. Every stage open.</h1>
+        <p>18 and 19 February 2027</p>
+        <p id="countdown" role="timer"></p>
+        <a class="button" href="#register">Register for an event</a>
+      </div>
+      <ul id="stats" class="stats"></ul>
+      <h2>Announcements</h2>
+      <ul id="news" class="news"></ul>
+    </section>
+
+    <section class="page" id="events">
+      <h2>Events</h2>
+      <div class="filters">
+        <label for="search">Search events</label>
+        <input id="search" type="search">
+        <label for="category">Category</label>
+        <select id="category"><option>All</option><option>Cultural</option><option>Technical</option><option>Sports</option></select>
+      </div>
+      <div id="eventList" class="grid"></div>
+    </section>
+
+    <section class="page" id="schedule">
+      <h2>Schedule</h2>
+      <div id="timetable"></div>
+    </section>
+
+    <section class="page" id="register">
+      <h2>Event registration</h2>
+      <form id="regForm" novalidate>
+        <label for="name">Full name</label><input id="name" name="name" autocomplete="name">
+        <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email">
+        <label for="phone">Mobile number (10 digits)</label><input id="phone" name="phone" inputmode="numeric">
+        <label for="event">Event</label><select id="event" name="event"></select>
+        <button class="button">Register</button>
+        <p id="regMsg" role="status"></p>
+      </form>
+      <h3>Your registrations on this device</h3>
+      <ul id="myList" class="news"></ul>
+    </section>
+
+    <section class="page" id="gallery">
+      <h2>Gallery</h2>
+      <div id="photos" class="grid"></div>
+      <dialog id="viewer">
+        <img id="bigPhoto" alt="">
+        <form method="dialog"><button class="button">Close</button></form>
+      </dialog>
+    </section>
+
+    <section class="page" id="contact">
+      <h2>Contact</h2>
+      <p>Student Activity Centre, Main Block<br>Email: <a href="mailto:fest@example.edu">fest@example.edu</a></p>
+      <form id="contactForm">
+        <label for="cName">Your name</label><input id="cName" required>
+        <label for="cMsg">Message</label><textarea id="cMsg" rows="4" required></textarea>
+        <button class="button">Open in email app</button>
+      </form>
+    </section>
+  </main>
+
+  <footer><p>Rangmanch college festival</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

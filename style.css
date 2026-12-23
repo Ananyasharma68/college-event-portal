@@ -1,0 +1,45 @@
+:root { --blue:#2436b0; --gold:#ffb000; --pink:#d92f6a; --ink:#14163a; --paper:#fbfbf7; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font: 16px/1.6 'Instrument Sans', sans-serif; color: var(--ink); background: var(--paper); }
+h1, h2, h3, .logo, strong { font-family: 'Bricolage Grotesque', sans-serif; line-height: 1.15; }
+h2 { font-size: 2rem; margin: 2rem 0 1rem; }
+h3 { margin: .5rem 0; }
+a { color: var(--blue); }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 1rem 5%; border-bottom: 3px solid var(--ink); }
+.logo { font-size: 1.4rem; font-weight: 800; text-decoration: none; }
+nav { display: none; width: 100%; flex-direction: column; }
+nav.open { display: flex; }
+nav a { padding: .5rem 0; text-decoration: none; color: var(--ink); }
+nav a.active { color: var(--pink); text-decoration: underline; }
+main { max-width: 1100px; margin: auto; padding: 1.5rem 5% 3rem; min-height: 70vh; }
+.page { display: none; }
+.page.show { display: block; }
+.hero { background: var(--blue); color: white; padding: 2.5rem 1.5rem; }
+.hero h1 { font-size: clamp(2.3rem, 8vw, 5rem); max-width: 12ch; margin-bottom: 1rem; }
+#countdown { font-size: 1.5rem; color: var(--gold); margin: 1rem 0; font-variant-numeric: tabular-nums; }
+.button, #menu { display: inline-block; border: 2px solid var(--ink); background: var(--gold); color: var(--ink); padding: .65rem 1.2rem; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+.button:hover { background: var(--pink); color: white; }
+.button:disabled { background: #ddd; color: #555; cursor: not-allowed; }
+:focus-visible { outline: 3px solid var(--pink); outline-offset: 2px; }
+.stats { display: flex; flex-wrap: wrap; list-style: none; border-bottom: 3px solid var(--ink); }
+.stats li { flex: 1 1 130px; padding: 1rem 0; }
+.stats strong { display: block; font-size: 2.2rem; }
+.news { list-style: none; }
+.news li { padding: .7rem 0; border-bottom: 1px solid #c9cad8; }
+.grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.grid img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+.photo { border: 0; padding: 0; cursor: pointer; }
+input, select, textarea { width: 100%; padding: .65rem; font: inherit; border: 2px solid var(--ink); background: white; }
+label { display: block; margin: .8rem 0 .2rem; font-weight: 600; }
+form .button { margin-top: 1rem; }
+#regForm, #contactForm { max-width: 480px; }
+.filters { margin-bottom: 1.5rem; max-width: 480px; }
+.row { display: grid; grid-template-columns: 6rem 1fr; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid #c9cad8; }
+dialog { margin: auto; border: 3px solid var(--ink); padding: 1rem; width: min(90vw, 700px); }
+dialog img { width: 100%; }
+footer { background: var(--ink); color: white; text-align: center; padding: 1.5rem; }
+@media (min-width: 800px) {
+  #menu { display: none; }
+  nav { display: flex; width: auto; flex-direction: row; gap: 1.5rem; }
+  .hero { padding: 4rem; }
+}
